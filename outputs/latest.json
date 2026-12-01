@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-11-30",
+  "tarih": "2026-12-01",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,48 +11,47 @@
   },
   "gelismeler": [
     {
-      "id": "2026-11-30-01",
-      "oncelik": "KRITIK",
+      "id": "2026-12-01-01",
+      "oncelik": "BILGI",
       "durum": "YURURLUKTE",
-      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 509)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 598)",
-      "mevzuat_ref": "VUK Genel Tebliği Sıra No: 598",
-      "yururluk_tarihi": "2026-11-24",
-      "sektorler": [
-        "Genel",
-        "E-Ticaret"
-      ],
-      "etkilenen_alan": "Vergi Usul Kanunu",
-      "ymm_aksiyonu": "Mükelleflerin e-belge uygulamalarına uyum süreçlerini ve tebliğ ile getirilen yeni zorunlulukları kontrol ediniz.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
-    },
-    {
-      "id": "2026-11-30-02",
-      "oncelik": "KRITIK",
-      "durum": "YURURLUKTE",
-      "baslik": "Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
-      "mevzuat_ref": "6183 sayılı Kanun",
+      "baslik": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Yayımlandı",
+      "mevzuat_ref": "Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
       "yururluk_tarihi": "2026-11-27",
       "sektorler": [
         "Genel"
       ],
-      "etkilenen_alan": "Tahsilat",
-      "ymm_aksiyonu": "Amme alacaklarının tahsilat süreçlerine ilişkin güncel tebliğ hükümlerini inceleyiniz.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "Vergi Tahsilatı",
+      "ymm_aksiyonu": "Tebliğ içeriğinin incelenerek mükellef borç yapılandırma ve tahsilat süreçlerinde dikkate alınması.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19590tahsilatgeneltebligiseri:csirano:10resmigazetedeyayimlandi"
     },
     {
-      "id": "2026-11-30-03",
+      "id": "2026-12-01-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "12028 Sayılı Cumhurbaşkanı Kararı ile Amme Alacakları Tahsil Usulü Hakkında Kanun Düzenlemesi",
+      "mevzuat_ref": "6183 sayılı Kanun, 12028 sayılı CB Kararı",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi, Amme Alacakları",
+      "ymm_aksiyonu": "Gecikme zammı oranları ve tahsilat usullerindeki değişikliklerin mükellef hesaplarına yansıtılması.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/1958912028sayilicumhurbaskanikarari27112026tarihlive33443s"
+    },
+    {
+      "id": "2026-12-01-03",
       "oncelik": "BILGI",
       "durum": "YURURLUKTE",
-      "baslik": "Kaynak Kullanımını Destekleme Fonu (KKDF) Kesintisi Hakkında Karar (Karar Sayısı: 12027)",
-      "mevzuat_ref": "Cumhurbaşkanı Kararı 12027",
+      "baslik": "Kaynak Kullanımını Destekleme Fonu (KKDF) Kesintisi Hakkında Karar",
+      "mevzuat_ref": "12027 sayılı Cumhurbaşkanı Kararı",
       "yururluk_tarihi": "2026-11-26",
       "sektorler": [
         "Genel",
         "Üretim"
       ],
-      "etkilenen_alan": "KKDF",
-      "ymm_aksiyonu": "Asya Altyapı Yatırım Bankasından sağlanan kredilerdeki KKDF kesinti oranlarını ve kapsamını değerlendiriniz.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "Finansman, KKDF",
+      "ymm_aksiyonu": "Yurt dışı kredi kullanımlarında KKDF kesinti oranlarının kontrol edilmesi.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19595kaynakkullaniminidesteklemefonukesintisi"
     }
   ]
 }
