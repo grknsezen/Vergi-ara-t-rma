@@ -1,0 +1,56 @@
+{
+  "tarih": "2026-12-03",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-03-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Yayımlandı",
+      "mevzuat_ref": "6183 sayılı Kanun",
+      "yururluk_tarihi": "2026-12-03",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Tahsilatı",
+      "ymm_aksiyonu": "Tecil ve taksitlendirme şartlarını inceleyerek mükellef borç yapılandırma süreçlerini yönetin.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19649tahsilatgeneltebligiseri:bsirano:21resmigazetedeyayimlandi"
+    },
+    {
+      "id": "2026-12-03-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Yayımlandı",
+      "mevzuat_ref": "6183 sayılı Kanun",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Tahsilatı",
+      "ymm_aksiyonu": "Tebliğ içeriğini ve açıklayıcı bilgi notunu inceleyerek mükellef bilgilendirmesi yapın.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19590tahsilatgeneltebligiseri:csirano:10resmigazetedeyayimlandi"
+    },
+    {
+      "id": "2026-12-03-03",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "12028 Sayılı Cumhurbaşkanı Kararı ile Gecikme Zammı Oranları",
+      "mevzuat_ref": "6183 sayılı Kanun md. 51",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Borçları",
+      "ymm_aksiyonu": "Gecikme zammı hesaplamalarında güncel oranları dikkate alın.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/1958912028sayilicumhurbaskanikarari27112026tarihlive33443s"
+    }
+  ]
+}
