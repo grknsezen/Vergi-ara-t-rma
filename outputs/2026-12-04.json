@@ -1,0 +1,70 @@
+{
+  "tarih": "2026-12-04",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-04-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Yayımlandı",
+      "mevzuat_ref": "Tahsilat Genel Tebliği (Seri:B Sıra No:21)",
+      "yururluk_tarihi": "Resmî Gazete'de yayımlandığı tarih",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanunun 48 inci maddesinde düzenlenen tecil ve taksitlendirme işlemleri.",
+      "ymm_aksiyonu": "Tecil ve taksitlendirme talebinde bulunacak mükelleflerin borç durumları ve Tebliğ ile getirilen yeni şartlar gözden geçirilerek gerekli başvurular yönlendirilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19649tahsilatgeneltebligiseri:bsirano:21resmigazetedeyayimlandi"
+    },
+    {
+      "id": "2026-12-04-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "12059 Sayılı Cumhurbaşkanı Kararı ile Konaklama Vergisi Oranı Düzenlendi",
+      "mevzuat_ref": "12059 Sayılı Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "Resmî Gazete'de yayımlandığı tarih",
+      "sektorler": [
+        "Hizmet"
+      ],
+      "etkilenen_alan": "6802 sayılı Gider Vergileri Kanununun 34 üncü maddesi uyarınca konaklama vergisi oranı uygulaması.",
+      "ymm_aksiyonu": "Konaklama tesisleri işleten mükelleflerin konaklama vergisi hesaplama ve faturalama süreçlerinde ilgili oran değişikliklerinin doğruluğu denetlenmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/1961112059sayilicumhurbaskanikarariresmigazetedeyayimlandi"
+    },
+    {
+      "id": "2026-12-04-03",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:C Sıra No:10) Yayımlandı",
+      "mevzuat_ref": "Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Kanun kapsamında amme alacaklarının tahsilat uygulamaları.",
+      "ymm_aksiyonu": "Tebliğ ve açıklayıcı bilgi notu kapsamında amme alacaklarının takip ve tahsiline ilişkin belirlenen usul ve esaslar takip edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19590tahsilatgeneltebligiseri:csirano:10resmigazetedeyayimlandi"
+    },
+    {
+      "id": "2026-12-04-04",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "6183 Sayılı Kanunun 51 inci Maddesi Kapsamında 12028 Sayılı Cumhurbaşkanı Kararı Yayımlandı",
+      "mevzuat_ref": "12028 Sayılı Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Kanunun 51 inci maddesi uyarınca kamu alacaklarına uygulanan gecikme zammı oranı.",
+      "ymm_aksiyonu": "Vadesinde ödenmemiş kamu borçları bulunan mükelleflerin faiz ve gecikme zammı hesaplamaları güncel oran üzerinden teyit edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/1958912028sayilicumhurbaskanikarari27112026tarihlive33443s"
+    }
+  ]
+}
