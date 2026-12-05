@@ -1,0 +1,57 @@
+{
+  "tarih": "2026-12-05",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-05-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Yayımlandı",
+      "mevzuat_ref": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) / 6183 Sayılı Kanun Madde 48",
+      "yururluk_tarihi": "2026-12-05",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun kapsamında borçların tecil ve taksitlendirilmesi şartları",
+      "ymm_aksiyonu": "Vergi dairelerine vadesi geçmiş borcu bulunan mükelleflerin 6183 sayılı Kanunun 48 inci maddesi kapsamındaki tecil ve taksitlendirme başvurularında yeni belirlenen usul, süre ve şartlar kontrol edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-05-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Konaklama Vergisi Oranına İlişkin 12059 Sayılı Cumhurbaşkanı Kararı Yayımlandı",
+      "mevzuat_ref": "12059 Sayılı Cumhurbaşkanı Kararı / 6802 Sayılı Kanun Madde 34",
+      "yururluk_tarihi": "2026-12-05",
+      "sektorler": [
+        "Hizmet"
+      ],
+      "etkilenen_alan": "6802 sayılı Gider Vergileri Kanununun 34 üncü maddesinde düzenlenen Konaklama Vergisi oran uygulaması",
+      "ymm_aksiyonu": "Konaklama hizmeti sunan mükelleflerin düzenledikleri fatura ve belgelerde uyguladıkları konaklama vergisi oranları Karar doğrultusunda kontrol edilmeli ve beyanların doğruluğu teyit edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-05-03",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Çukurova Teknoloji Geliştirme Bölgesinin Sınır ve Koordinatlarının Değiştirilmesi",
+      "mevzuat_ref": "Cumhurbaşkanı Kararı Sayı: 12088",
+      "yururluk_tarihi": "2026-12-05",
+      "sektorler": [
+        "Genel",
+        "Hizmet"
+      ],
+      "etkilenen_alan": "Teknoloji Geliştirme Bölgesi kurumlar vergisi, gelir vergisi stopajı ve KDV istisna alanları",
+      "ymm_aksiyonu": "Çukurova Teknoloji Geliştirme Bölgesinde faaliyet gösteren veya yeni yerleşecek mükelleflerin teşvik ve istisna kapsamındaki faaliyet alanlarının yeni sınır ve koordinatlara uygunluğu denetlenmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261205-2.pdf"
+    }
+  ]
+}

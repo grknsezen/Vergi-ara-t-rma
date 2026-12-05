@@ -6,3 +6,5 @@
 - **2026-12-03:** Puan 5/5 | AI: True | Kaynaklar: {'resmi_gazete': 'ok', 'mevzuat_gov': 'ok', 'gib': 'ok:reader', 'turmob': 'ok'}
 
 - **2026-12-04:** Puan 5/5 | AI: True | Kaynaklar: {'resmi_gazete': 'ok', 'mevzuat_gov': 'ok', 'gib': 'ok:reader', 'turmob': 'ok'}
+
+- **2026-12-05:** Puan 5/5 | AI: True | Kaynaklar: {'resmi_gazete': 'ok', 'mevzuat_gov': 'ok', 'gib': 'ok:reader', 'turmob': 'ok'}
