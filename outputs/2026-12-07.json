@@ -1,0 +1,56 @@
+{
+  "tarih": "2026-12-07",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-07-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Tahsilat Genel Tebliği (Seri:B Sıra No:21) Yayımlandı",
+      "mevzuat_ref": "Tahsilat Genel Tebliği (Seri:B Sıra No:21)",
+      "yururluk_tarihi": "2026-12-07",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanun'un 48. maddesi uyarınca tecil ve taksitlendirme işlemleri",
+      "ymm_aksiyonu": "Tecil ve taksitlendirme talebinde bulunacak mükelleflerin başvuru şartları ve teminat durumları Tebliğde belirlenen yeni usul ve esaslara göre değerlendirilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-07-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "12059 Sayılı Cumhurbaşkanı Kararı ile Konaklama Vergisi Oranı Düzenlemesi",
+      "mevzuat_ref": "12059 Sayılı Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "2026-12-07",
+      "sektorler": [
+        "Hizmet"
+      ],
+      "etkilenen_alan": "6802 sayılı Gider Vergileri Kanunu'nun 34. maddesi kapsamındaki konaklama vergisi oranı",
+      "ymm_aksiyonu": "Konaklama tesisleri işleten mükelleflerin fatura ve beyan sistemlerinde Karar ile belirlenen güncel vergi oranı kontrol edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-07-03",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "12028 Sayılı Cumhurbaşkanı Kararı ve Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
+      "mevzuat_ref": "12028 Sayılı Cumhurbaşkanı Kararı / Tahsilat Genel Tebliği (Seri:C Sıra No:10)",
+      "yururluk_tarihi": "2026-11-27",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "6183 sayılı Kanun'un 51. maddesi kapsamındaki gecikme zammı uygulaması",
+      "ymm_aksiyonu": "Vadesinde ödenmeyen kamu borçlarına ilişkin gecikme zammı hesaplamaları ve mükellef maliyet analizleri güncel oranlar doğrultusunda revize edilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    }
+  ]
+}
