@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-09",
+  "tarih": "2026-12-10",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -9,5 +9,64 @@
     "gib": "ok:reader",
     "turmob": "ok"
   },
-  "gelismeler": []
+  "gelismeler": [
+    {
+      "id": "2026-12-10-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "GVK 94 ve KVK 30 Kapsamında Vergi Kesintisi Yapılacak Ülkeler ile Uygulanacak Tevkifat Oranlarına İlişkin Cumhurbaşkanı Kararı",
+      "mevzuat_ref": "193 Sayılı GVK Md. 94, 5520 Sayılı KVK Md. 30",
+      "yururluk_tarihi": "2026-12-10",
+      "sektorler": [
+        "Genel",
+        "Hizmet"
+      ],
+      "etkilenen_alan": "Dar mükellefiyete tabi kurumlara ve kişilere yapılan yurt dışı ödemelerindeki stopaj tevkifatı, vergi cenneti/kara liste ülke transferleri.",
+      "ymm_aksiyonu": "Mükelleflerin yurt dışı mukimi kişi ve kurumlara yapacağı ödemelerde vergi cenneti veya kapsama alınan ülkeler listesi kontrol edilmeli; GVK 94 ve KVK 30 uyarınca uygulanacak yeni stopaj oranları doğrultusunda muhtasar beyannameler ve tam tasdik denetimleri güncellenmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-3.pdf"
+    },
+    {
+      "id": "2026-12-10-02",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "mevzuat_ref": "6102 Sayılı Türk Ticaret Kanunu",
+      "yururluk_tarihi": "2027-01-01",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "TTK kapsamındaki ticari defter tutma, tescil, ilan, genel kurul toplantıları ve finansal tablo yükümlülüklerine aykırılık cezaları.",
+      "ymm_aksiyonu": "Mükelleflerin Türk Ticaret Kanunu kapsamındaki defter açılış/kapanış tasdikleri, bağımsız denetim/tasdik raporu yükümlülükleri ve ticaret sicil bildirimlerinde 2027 yılı için belirlenen yeni ceza tutarları hakkında yönetim kurulları ve mali işler birimleri uyarılmalıdır.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261210-11.htm"
+    },
+    {
+      "id": "2026-12-10-03",
+      "oncelik": "IZLENECEK",
+      "durum": "YURURLUKTE",
+      "baslik": "5520 Sayılı KVK Kapsamında Tek Taraflı Peşin Fiyatlandırma Anlaşması İmzalanması",
+      "mevzuat_ref": "5520 Sayılı Kurumlar Vergisi Kanunu Md. 13",
+      "yururluk_tarihi": "2026-12-10",
+      "sektorler": [
+        "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "Transfer fiyatlandırması ve ilişkili kişi işlemlerinde yöntem belirleme, örtülü kazanç dağıtımı risklerinin eliminasyonu.",
+      "ymm_aksiyonu": "Çok uluslu veya yoğun ilişkili kişi işlemi bulunan mükelleflerde transfer fiyatlandırması risk analizi yapılmalı; idare ile peşin fiyatlandırma anlaşması (APA) mekanizmasının tam tasdik kapsamındaki firmalar için fizibilitesi değerlendirilmelidir.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-10-04",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber ve İnfografik",
+      "mevzuat_ref": "6183 Sayılı Kanun Md. 48, Seri: B Sıra No: 21 Tahsilat Genel Tebliği",
+      "yururluk_tarihi": "2026-12-10",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi borçlarının tecil ve taksitlendirilmesi, gecikme zammı ve tecil faizi hesaplamaları.",
+      "ymm_aksiyonu": "Vergi borcu bulunan mükelleflerin nakit akış yönetimi çerçevesinde yıllık %18 tecil faizi imkanından ve 6183 sayılı Kanunun 48 inci maddesi kapsamındaki yeni başvuru şartlarından yararlanması yönünde bilgilendirme yapılmalıdır.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    }
+  ]
 }
