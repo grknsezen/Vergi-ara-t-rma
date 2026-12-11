@@ -1,0 +1,43 @@
+{
+  "tarih": "2026-12-11",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-11-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesi",
+      "mevzuat_ref": "6183 sayılı Kanun, Seri: B Sıra No: 21 Tahsilat Genel Tebliği",
+      "yururluk_tarihi": "2026-12-03",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Borçları ve Tahsilat",
+      "ymm_aksiyonu": "Mükelleflerin tecil ve taksitlendirme başvurularında %18 faiz oranının dikkate alınması ve güncel rehberin incelenmesi.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19691vergiborclarininyillik18oranindatec"
+    },
+    {
+      "id": "2026-12-11-02",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Tek Taraflı Peşin Fiyatlandırma Anlaşması İmzalanması",
+      "mevzuat_ref": "5520 sayılı Kurumlar Vergisi Kanunu Madde 13",
+      "yururluk_tarihi": "2026-12-11",
+      "sektorler": [
+        "Üretim",
+        "İhracat"
+      ],
+      "etkilenen_alan": "Transfer Fiyatlandırması",
+      "ymm_aksiyonu": "Transfer fiyatlandırması kapsamında peşin fiyatlandırma anlaşmalarının vergi planlaması ve risk yönetimi açısından değerlendirilmesi.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel/19707pesinfiyatlandirmaanlasmasiimzalanmistir"
+    }
+  ]
+}
