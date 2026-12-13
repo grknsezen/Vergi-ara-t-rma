@@ -1,0 +1,29 @@
+{
+  "tarih": "2026-12-13",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-13-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar",
+      "mevzuat_ref": "4760 Sayılı ÖTV Kanunu, Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "2026-12-13",
+      "sektorler": [
+        "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "ÖTV Kanununa ekli (III) sayılı listenin (A) cetvelinde yer alan malların asgari maktu vergi tutarları ve ÖTV beyanları.",
+      "ymm_aksiyonu": "Kapsamdaki malların imalatı ve ithalatı ile iştigal eden mükelleflerin faturalama ve ÖTV hesaplama sistemlerinde güncellenen asgari maktu tutarların kontrol edilmesi, ÖTV beyannamelerinin yeni tutarlara uygun olarak düzenlenmesinin temini.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
+    }
+  ]
+}

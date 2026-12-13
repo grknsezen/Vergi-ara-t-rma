@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-12",
+  "tarih": "2026-12-13",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,46 +11,19 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-12-01",
+      "id": "2026-12-13-01",
       "oncelik": "KRITIK",
       "durum": "YURURLUKTE",
-      "baslik": "12107 Sayılı Cumhurbaşkanı Kararı Kapsamında Vergi Kesintisi Yapılacak Ülkeler",
-      "mevzuat_ref": "12107 Sayılı Cumhurbaşkanı Kararı (GVK Madde 94, KVK Madde 30)",
-      "yururluk_tarihi": "2026-12-12",
+      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar",
+      "mevzuat_ref": "4760 Sayılı ÖTV Kanunu, Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "2026-12-13",
       "sektorler": [
+        "Üretim",
         "Genel"
       ],
-      "etkilenen_alan": "GVK 94 ve KVK 30 kapsamındaki tevkifat ve stopaj uygulamaları, yurt dışı ödemeleri",
-      "ymm_aksiyonu": "Vergi kesintisi yapılacak ülkeler listesindeki güncellemeler incelenmeli, yurt dışına yapılan ödemelerde uygulanacak tevkifat oranları doğrulanmalı ve tam tasdik denetimlerinde dikkate alınmalıdır.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
-    },
-    {
-      "id": "2026-12-12-02",
-      "oncelik": "BILGI",
-      "durum": "YURURLUKTE",
-      "baslik": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesine İlişkin Rehber Yayımlandı",
-      "mevzuat_ref": "Seri: B Sıra No: 21 Tahsilat Genel Tebliği, 6183 Sayılı Kanun Madde 48",
-      "yururluk_tarihi": "2026-12-03",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "6183 sayılı Kanun kapsamında tecil ve taksitlendirme işlemleri, tecil faizi",
-      "ymm_aksiyonu": "Vergi borçlarını taksitlendirmek isteyen mükelleflere yıllık %18 tecil faizi oranı ve yayımlanan rehber doğrultusunda başvuru şartları hakkında danışmanlık verilmelidir.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
-    },
-    {
-      "id": "2026-12-12-03",
-      "oncelik": "BILGI",
-      "durum": "YURURLUKTE",
-      "baslik": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-      "mevzuat_ref": "7440 Sayılı Kanun",
-      "yururluk_tarihi": "2026-12-12",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "Yapılandırma taksit ödemeleri ve yapılandırma haklarının korunması",
-      "ymm_aksiyonu": "7440 sayılı Kanun kapsamında taksitli ödeme seçeneğini tercih eden mükelleflerin hak kaybına uğramaması adına taksit ödeme vadeleri ve şartları hatırlatılmalıdır.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "ÖTV Kanununa ekli (III) sayılı listenin (A) cetvelinde yer alan malların asgari maktu vergi tutarları ve ÖTV beyanları.",
+      "ymm_aksiyonu": "Kapsamdaki malların imalatı ve ithalatı ile iştigal eden mükelleflerin faturalama ve ÖTV hesaplama sistemlerinde güncellenen asgari maktu tutarların kontrol edilmesi, ÖTV beyannamelerinin yeni tutarlara uygun olarak düzenlenmesinin temini.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
     }
   ]
 }
