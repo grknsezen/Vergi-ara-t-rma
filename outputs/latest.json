@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-13",
+  "tarih": "2026-12-14",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,19 +11,32 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-13-01",
+      "id": "2026-12-14-01",
       "oncelik": "KRITIK",
       "durum": "YURURLUKTE",
-      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (A) Cetvelinde Yer Alan Bazı Mallara Uygulanacak Asgari Maktu Vergi Tutarının Yeniden Belirlenmesi Hakkında Karar",
-      "mevzuat_ref": "4760 Sayılı ÖTV Kanunu, Cumhurbaşkanı Kararı",
-      "yururluk_tarihi": "2026-12-13",
+      "baslik": "Vergi Borçlarının Yıllık %18 Oranında Tecil Faiziyle Taksitlendirilmesi",
+      "mevzuat_ref": "6183 sayılı Kanun, Seri: B Sıra No: 21 Tahsilat Genel Tebliği",
+      "yururluk_tarihi": "2026-12-03",
       "sektorler": [
-        "Üretim",
         "Genel"
       ],
-      "etkilenen_alan": "ÖTV Kanununa ekli (III) sayılı listenin (A) cetvelinde yer alan malların asgari maktu vergi tutarları ve ÖTV beyanları.",
-      "ymm_aksiyonu": "Kapsamdaki malların imalatı ve ithalatı ile iştigal eden mükelleflerin faturalama ve ÖTV hesaplama sistemlerinde güncellenen asgari maktu tutarların kontrol edilmesi, ÖTV beyannamelerinin yeni tutarlara uygun olarak düzenlenmesinin temini.",
-      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261213-2.pdf"
+      "etkilenen_alan": "Tahsilat ve Tecil İşlemleri",
+      "ymm_aksiyonu": "Mükelleflerin tecil ve taksitlendirme başvurularında güncel %18 faiz oranının dikkate alınması ve rehberin incelenmesi.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-14-02",
+      "oncelik": "IZLENECEK",
+      "durum": "YURURLUKTE",
+      "baslik": "GVK 94. Madde ve KVK 30. Madde Kapsamında Vergi Kesintisi Yapılacak Ülkeler",
+      "mevzuat_ref": "193 sayılı GVK, 5520 sayılı KVK, 12107 sayılı Cumhurbaşkanı Kararı",
+      "yururluk_tarihi": "2026-12-14",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Stopaj ve Uluslararası Vergilendirme",
+      "ymm_aksiyonu": "İlgili Cumhurbaşkanı Kararı'nın kapsamı ve güncellenen ülke listesinin vergi kesintisi süreçlerinde uygulanması.",
+      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
     }
   ]
 }
