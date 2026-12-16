@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-15",
+  "tarih": "2026-12-16",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,63 +11,47 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-15-01",
+      "id": "2026-12-16-01",
       "oncelik": "KRITIK",
       "durum": "YURURLUKTE",
-      "baslik": "Malttan Üretilen Biralar İçin ÖTV Asgari Maktu Vergi Tutarı Yeniden Belirlendi",
-      "mevzuat_ref": "12129 Sayılı Cumhurbaşkanı Kararı",
-      "yururluk_tarihi": "2026-12-15",
+      "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+      "mevzuat_ref": "Karar Sayısı: 12131",
+      "yururluk_tarihi": "2026-12-16",
       "sektorler": [
         "Üretim",
         "Genel"
       ],
-      "etkilenen_alan": "Özel Tüketim Vergisi (ÖTV III Sayılı Liste / Malttan üretilen biralarda asgari maktu vergi)",
-      "ymm_aksiyonu": "İlgili sektörde faaliyet gösteren mükelleflerin ÖTV beyanlarında güncellenen asgari maktu tutarları dikkate alarak beyanname kontrolleri ve tam tasdik denetim süreçleri yürütülmelidir.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "ÖTV",
+      "ymm_aksiyonu": "Mükelleflerin ÖTV beyanlarının ve maliyet hesaplarının güncel oranlara göre revize edilmesi gerekmektedir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf"
     },
     {
-      "id": "2026-12-15-02",
-      "oncelik": "KRITIK",
-      "durum": "YURURLUKTE",
-      "baslik": "GVK 94 ve KVK 30 Kapsamında Vergi Kesintisi Yapılacak Ülkeler ve Uygulama Esasları",
-      "mevzuat_ref": "12107 Sayılı Cumhurbaşkanı Kararı, 193 Sayılı GVK Md. 94, 5520 Sayılı KVK Md. 30",
-      "yururluk_tarihi": "2026-12-15",
-      "sektorler": [
-        "İhracat",
-        "Genel"
-      ],
-      "etkilenen_alan": "Dar mükellef kurumlara ve kişilere yapılan ödemelerde tevkifat/vergi kesintisi uygulamaları",
-      "ymm_aksiyonu": "Yurt dışına transferi yapılan hizmet, faiz, kâr payı vb. ödemelerde stopaj kesintisi listeleri ve ülke bazlı vergi anlaşmaları gözden geçirilmeli; tam tasdik kapsamındaki firmalar uyarılmalıdır.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
-    },
-    {
-      "id": "2026-12-15-03",
+      "id": "2026-12-16-02",
       "oncelik": "BILGI",
       "durum": "YURURLUKTE",
-      "baslik": "7440 Sayılı Yapılandırma Kanunu Taksit Ödemelerine İlişkin Duyuru",
-      "mevzuat_ref": "7440 Sayılı Kanun",
-      "yururluk_tarihi": "2026-12-15",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+      "mevzuat_ref": "VUK Tebliğ No: 600",
+      "yururluk_tarihi": "2026-12-16",
       "sektorler": [
         "Genel"
       ],
-      "etkilenen_alan": "Kamu borçları yapılandırması ve taksit ödeme süreçleri",
-      "ymm_aksiyonu": "Yapılandırma haklarının ihlal edilmemesi adına müşterilerin vadesi gelen 7440 sayılı Kanun taksit ödemelerinin takip edilmesi sağlanmalıdır.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "VUK",
+      "ymm_aksiyonu": "Tebliğ değişikliğinin defter tutma ve belge düzeni üzerindeki etkilerinin incelenmesi.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm"
     },
     {
-      "id": "2026-12-15-04",
+      "id": "2026-12-16-03",
       "oncelik": "BILGI",
       "durum": "YURURLUKTE",
-      "baslik": "5520 Sayılı KVK Kapsamında Tek Taraflı Peşin Fiyatlandırma Anlaşması İmzalanması",
-      "mevzuat_ref": "5520 Sayılı KVK Md. 13",
-      "yururluk_tarihi": "2026-12-15",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+      "mevzuat_ref": "VUK Tebliğ No: 601",
+      "yururluk_tarihi": "2026-12-16",
       "sektorler": [
-        "Üretim",
         "Genel"
       ],
-      "etkilenen_alan": "Transfer fiyatlandırması ve peşin fiyatlandırma anlaşması (APA)",
-      "ymm_aksiyonu": "İlişkili kişilerle yoğun sınır ötesi işlem hacmi bulunan mükellefler nezdinde transfer fiyatlandırması risk yönetimi amacıyla peşin fiyatlandırma anlaşması süreçleri tetkik edilmelidir.",
-      "kaynak_url": "https://www.gib.gov.tr/duyuru-arsivi/guncel"
+      "etkilenen_alan": "VUK",
+      "ymm_aksiyonu": "Tebliğ değişikliğinin uyum süreçlerine etkisinin değerlendirilmesi.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm"
     }
   ]
 }

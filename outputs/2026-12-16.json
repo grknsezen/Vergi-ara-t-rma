@@ -1,0 +1,57 @@
+{
+  "tarih": "2026-12-16",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-16-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "Bazı Mallara Uygulanan Özel Tüketim Vergisi Tutarlarının Yeniden Belirlenmesi Hakkında Karar (Karar Sayısı: 12131)",
+      "mevzuat_ref": "Karar Sayısı: 12131",
+      "yururluk_tarihi": "2026-12-16",
+      "sektorler": [
+        "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "ÖTV",
+      "ymm_aksiyonu": "Mükelleflerin ÖTV beyanlarının ve maliyet hesaplarının güncel oranlara göre revize edilmesi gerekmektedir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-1.pdf"
+    },
+    {
+      "id": "2026-12-16-02",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+      "mevzuat_ref": "VUK Tebliğ No: 600",
+      "yururluk_tarihi": "2026-12-16",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "VUK",
+      "ymm_aksiyonu": "Tebliğ değişikliğinin defter tutma ve belge düzeni üzerindeki etkilerinin incelenmesi.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-5.htm"
+    },
+    {
+      "id": "2026-12-16-03",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 465)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 601)",
+      "mevzuat_ref": "VUK Tebliğ No: 601",
+      "yururluk_tarihi": "2026-12-16",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "VUK",
+      "ymm_aksiyonu": "Tebliğ değişikliğinin uyum süreçlerine etkisinin değerlendirilmesi.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261216-6.htm"
+    }
+  ]
+}
