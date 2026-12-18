@@ -1,0 +1,43 @@
+{
+  "tarih": "2026-12-18",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-18-01",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "2872 Sayılı Çevre Kanunu Uyarınca Alınacak Geri Kazanım Katılım Payı Tutarlarına İlişkin Tebliğ (2027/1)",
+      "mevzuat_ref": "2872 Sayılı Çevre Kanunu",
+      "yururluk_tarihi": "2027-01-01",
+      "sektorler": [
+        "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "GEKAP",
+      "ymm_aksiyonu": "Mükelleflerin 2027 yılı GEKAP beyan tutarlarını güncellemeleri ve beyanname süreçlerini takip etmeleri sağlanmalıdır.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-6.htm"
+    },
+    {
+      "id": "2026-12-18-02",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
+      "mevzuat_ref": "Gelir Vergisi Kanunu",
+      "yururluk_tarihi": "2026-12-18",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Gelir Vergisi",
+      "ymm_aksiyonu": "Tebliğ değişikliğinin gelir vergisi matrahı ve beyan süreçlerine etkileri incelenerek mükellefler bilgilendirilmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261218-7.htm"
+    }
+  ]
+}
