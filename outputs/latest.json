@@ -1,12 +1,12 @@
 {
-  "tarih": "2026-12-20",
+  "tarih": "2026-12-21",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
   "kaynak_durumu": {
     "resmi_gazete": "ok",
     "mevzuat_gov": "ok",
-    "gib": "ok:reader",
+    "gib": "erisim_hatasi:ReadTimeout",
     "turmob": "ok"
   },
   "gelismeler": []
