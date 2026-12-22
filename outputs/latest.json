@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-21",
+  "tarih": "2026-12-22",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -9,5 +9,35 @@
     "gib": "erisim_hatasi:ReadTimeout",
     "turmob": "ok"
   },
-  "gelismeler": []
+  "gelismeler": [
+    {
+      "id": "2026-12-22-01",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "6585 Sayılı Perakende Ticaretin Düzenlenmesi Hakkında Kanunun 18 inci Maddesine Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "mevzuat_ref": "Mevzuat No: 47427",
+      "yururluk_tarihi": "2027-01-01",
+      "sektorler": [
+        "E-Ticaret",
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi/Ceza",
+      "ymm_aksiyonu": "Mükelleflerin 2027 yılı idari para cezası tutarları konusunda bilgilendirilmesi ve uyum süreçlerinin gözden geçirilmesi.",
+      "kaynak_url": "mevzuat?MevzuatNo=47427&MevzuatTur=9&MevzuatTertip=5"
+    },
+    {
+      "id": "2026-12-22-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "6102 Sayılı Türk Ticaret Kanununa Göre 2027 Yılında Uygulanacak Olan İdari Para Cezalarına İlişkin Tebliğ",
+      "mevzuat_ref": "Mevzuat No: 47425",
+      "yururluk_tarihi": "2027-01-01",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi/Ceza",
+      "ymm_aksiyonu": "TTK kapsamında uygulanacak idari para cezalarının güncellenmesi nedeniyle şirketlerin uyum risklerinin değerlendirilmesi.",
+      "kaynak_url": "mevzuat?MevzuatNo=47425&MevzuatTur=7&MevzuatTertip=5"
+    }
+  ]
 }
