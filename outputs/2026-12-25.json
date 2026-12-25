@@ -1,0 +1,85 @@
+{
+  "tarih": "2026-12-25",
+  "denetci_puani": 5,
+  "onay": true,
+  "ai_destekli": true,
+  "kaynak_durumu": {
+    "resmi_gazete": "ok",
+    "mevzuat_gov": "ok",
+    "gib": "ok:reader",
+    "turmob": "ok"
+  },
+  "gelismeler": [
+    {
+      "id": "2026-12-25-01",
+      "oncelik": "IZLENECEK",
+      "durum": "TASLAK",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 507) Taslağı",
+      "mevzuat_ref": "VUK",
+      "yururluk_tarihi": "Belli değil",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Usul Kanunu",
+      "ymm_aksiyonu": "Taslak metni inceleyerek mükellefleri bilgilendiriniz.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-25-02",
+      "oncelik": "IZLENECEK",
+      "durum": "TASLAK",
+      "baslik": "YN ÖKC Muafiyeti ve Entegrasyon Zorunluluğuna İlişkin VUK Genel Tebliğ Taslağı",
+      "mevzuat_ref": "VUK",
+      "yururluk_tarihi": "Belli değil",
+      "sektorler": [
+        "E-Ticaret",
+        "Hizmet"
+      ],
+      "etkilenen_alan": "Vergi Usul Kanunu",
+      "ymm_aksiyonu": "ÖKC entegrasyonu olan mükelleflerin durumunu gözden geçiriniz.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-25-03",
+      "oncelik": "IZLENECEK",
+      "durum": "TASLAK",
+      "baslik": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı",
+      "mevzuat_ref": "KDV Kanunu",
+      "yururluk_tarihi": "Belli değil",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "KDV İadesi",
+      "ymm_aksiyonu": "KDV iadesi süreçlerini etkileyebilecek değişiklikleri takip ediniz.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-25-04",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
+      "mevzuat_ref": "GVK",
+      "yururluk_tarihi": "2026-12-18",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Gelir Vergisi",
+      "ymm_aksiyonu": "İlgili tebliğ değişikliğini mevzuat arşivinize işleyiniz.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel"
+    },
+    {
+      "id": "2026-12-25-05",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 435)’nde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 600)",
+      "mevzuat_ref": "VUK",
+      "yururluk_tarihi": "2026-12-16",
+      "sektorler": [
+        "Genel"
+      ],
+      "etkilenen_alan": "Vergi Usul Kanunu",
+      "ymm_aksiyonu": "Mükellef uyum süreçlerinde dikkate alınız.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel"
+    }
+  ]
+}
