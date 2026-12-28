@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-27",
+  "tarih": "2026-12-28",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,7 +11,7 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-27-01",
+      "id": "2026-12-28-01",
       "oncelik": "KRITIK",
       "durum": "YURURLUKTE",
       "baslik": "Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)",
@@ -19,68 +19,56 @@
       "yururluk_tarihi": "2026-12-24",
       "sektorler": [
         "Genel",
-        "Hizmet"
+        "Üretim"
       ],
       "etkilenen_alan": "Vergi",
-      "ymm_aksiyonu": "Mükelleflerin hasılat esaslı vergilendirme kapsamına girip girmediğinin ve oranların kontrol edilmesi.",
+      "ymm_aksiyonu": "Mükelleflerin hasılat esaslı vergilendirme şartlarını taşıyıp taşımadığının ve oranların kontrolü.",
       "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/1983712144sayilicumhurbaskanikarariresmigazetedeyayimlandi"
     },
     {
-      "id": "2026-12-27-02",
-      "oncelik": "BILGI",
-      "durum": "YURURLUKTE",
-      "baslik": "Gelir Vergisi Genel Tebliği (Seri No: 309)’nde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 336)",
-      "mevzuat_ref": "Gelir Vergisi Genel Tebliği (Seri No: 336)",
-      "yururluk_tarihi": "2026-12-18",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "GVK",
-      "ymm_aksiyonu": "Tebliğ değişikliklerinin beyanname düzenleme süreçlerine yansıtılması.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19794gelirvergisigeneltebligiserin"
-    },
-    {
-      "id": "2026-12-27-03",
+      "id": "2026-12-28-02",
       "oncelik": "IZLENECEK",
       "durum": "TASLAK",
       "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 507) Taslağı",
       "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
       "yururluk_tarihi": "Belli değil",
       "sektorler": [
-        "Genel"
+        "Genel",
+        "E-Ticaret"
       ],
-      "etkilenen_alan": "VUK",
-      "ymm_aksiyonu": "Taslak metnin incelenmesi ve varsa görüş bildirilmesi.",
+      "etkilenen_alan": "Vergi Usul Kanunu",
+      "ymm_aksiyonu": "Taslağın incelenmesi ve mükellef süreçlerine olası etkilerinin değerlendirilmesi.",
       "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19810baskanligimizcavergiusulkanunug"
     },
     {
-      "id": "2026-12-27-04",
-      "oncelik": "IZLENECEK",
-      "durum": "TASLAK",
-      "baslik": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı",
-      "mevzuat_ref": "KDV Genel Uygulama Tebliği Taslağı",
-      "yururluk_tarihi": "Belli değil",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "KDV iadesi",
-      "ymm_aksiyonu": "KDV iade süreçlerini etkileyebilecek değişikliklerin takibi.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19787baskanligimizcakatm"
-    },
-    {
-      "id": "2026-12-27-05",
+      "id": "2026-12-28-03",
       "oncelik": "IZLENECEK",
       "durum": "TASLAK",
       "baslik": "YN ÖKC muafiyeti ve entegrasyon zorunluluğuna ilişkin Vergi Usul Kanunu Genel Tebliği Taslağı",
       "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
       "yururluk_tarihi": "Belli değil",
       "sektorler": [
-        "E-Ticaret",
-        "Hizmet"
+        "Genel",
+        "E-Ticaret"
       ],
-      "etkilenen_alan": "VUK",
-      "ymm_aksiyonu": "Mükelleflerin ÖKC entegrasyon yükümlülüklerinin gözden geçirilmesi.",
+      "etkilenen_alan": "Vergi Usul Kanunu",
+      "ymm_aksiyonu": "Mükelleflerin ÖKC entegrasyon süreçlerinin taslak ile uyumunun takibi.",
       "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19809vergiusulkanunugeneltebligtaslagihakkindaduyuru"
+    },
+    {
+      "id": "2026-12-28-04",
+      "oncelik": "IZLENECEK",
+      "durum": "TASLAK",
+      "baslik": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı",
+      "mevzuat_ref": "KDV Genel Uygulama Tebliği Taslağı",
+      "yururluk_tarihi": "Belli değil",
+      "sektorler": [
+        "Genel",
+        "İhracat"
+      ],
+      "etkilenen_alan": "KDV İadesi",
+      "ymm_aksiyonu": "KDV iade süreçlerinde yaşanabilecek değişikliklerin analizi.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19787baskanligimizcakatm"
     }
   ]
 }
