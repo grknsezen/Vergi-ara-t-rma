@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-28",
+  "tarih": "2026-12-30",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,64 +11,62 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-28-01",
-      "oncelik": "KRITIK",
+      "id": "2026-12-30-01",
+      "oncelik": "BILGI",
       "durum": "YURURLUKTE",
-      "baslik": "Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)",
-      "mevzuat_ref": "12144 Sayılı Cumhurbaşkanı Kararı",
-      "yururluk_tarihi": "2026-12-24",
+      "baslik": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi",
+      "mevzuat_ref": "33476 sayılı Resmi Gazete",
+      "yururluk_tarihi": "2027-01-01",
       "sektorler": [
-        "Genel",
-        "Üretim"
+        "Genel"
       ],
-      "etkilenen_alan": "Vergi",
-      "ymm_aksiyonu": "Mükelleflerin hasılat esaslı vergilendirme şartlarını taşıyıp taşımadığının ve oranların kontrolü.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/1983712144sayilicumhurbaskanikarariresmigazetedeyayimlandi"
+      "etkilenen_alan": "YMM/SMMM Asgari Ücret",
+      "ymm_aksiyonu": "2027 yılı sözleşmelerinde yeni asgari ücret tarifesinin dikkate alınması.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm"
     },
     {
-      "id": "2026-12-28-02",
+      "id": "2026-12-30-02",
       "oncelik": "IZLENECEK",
       "durum": "TASLAK",
-      "baslik": "Vergi Usul Kanunu Genel Tebliği (Sıra No: 507) Taslağı",
+      "baslik": "Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 507) Taslağı",
       "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
-      "yururluk_tarihi": "Belli değil",
+      "yururluk_tarihi": "Belirsiz",
       "sektorler": [
-        "Genel",
-        "E-Ticaret"
+        "Genel"
       ],
       "etkilenen_alan": "Vergi Usul Kanunu",
-      "ymm_aksiyonu": "Taslağın incelenmesi ve mükellef süreçlerine olası etkilerinin değerlendirilmesi.",
+      "ymm_aksiyonu": "Taslak metnin incelenmesi ve varsa görüş bildirilmesi.",
       "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19810baskanligimizcavergiusulkanunug"
     },
     {
-      "id": "2026-12-28-03",
+      "id": "2026-12-30-03",
       "oncelik": "IZLENECEK",
       "durum": "TASLAK",
-      "baslik": "YN ÖKC muafiyeti ve entegrasyon zorunluluğuna ilişkin Vergi Usul Kanunu Genel Tebliği Taslağı",
+      "baslik": "YN ÖKC Muafiyeti ve Entegrasyon Zorunluluğuna İlişkin Vergi Usul Kanunu Genel Tebliğ Taslağı",
       "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
-      "yururluk_tarihi": "Belli değil",
+      "yururluk_tarihi": "Belirsiz",
       "sektorler": [
-        "Genel",
-        "E-Ticaret"
+        "E-Ticaret",
+        "Hizmet"
       ],
-      "etkilenen_alan": "Vergi Usul Kanunu",
-      "ymm_aksiyonu": "Mükelleflerin ÖKC entegrasyon süreçlerinin taslak ile uyumunun takibi.",
+      "etkilenen_alan": "Ödeme Kaydedici Cihazlar (ÖKC)",
+      "ymm_aksiyonu": "Mükelleflerin ÖKC entegrasyon süreçlerinin taslak kapsamında değerlendirilmesi.",
       "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19809vergiusulkanunugeneltebligtaslagihakkindaduyuru"
     },
     {
-      "id": "2026-12-28-04",
-      "oncelik": "IZLENECEK",
-      "durum": "TASLAK",
-      "baslik": "Katma Değer Vergisi Genel Uygulama Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Seri No: 59) Taslağı",
-      "mevzuat_ref": "KDV Genel Uygulama Tebliği Taslağı",
-      "yururluk_tarihi": "Belli değil",
+      "id": "2026-12-30-04",
+      "oncelik": "BILGI",
+      "durum": "YURURLUKTE",
+      "baslik": "Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)",
+      "mevzuat_ref": "33470 sayılı Resmi Gazete",
+      "yururluk_tarihi": "2026-12-24",
       "sektorler": [
-        "Genel",
-        "İhracat"
+        "Üretim",
+        "Hizmet"
       ],
-      "etkilenen_alan": "KDV İadesi",
-      "ymm_aksiyonu": "KDV iade süreçlerinde yaşanabilecek değişikliklerin analizi.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19787baskanligimizcakatm"
+      "etkilenen_alan": "KDV",
+      "ymm_aksiyonu": "Hasılat esaslı vergilendirme kapsamındaki mükelleflerin durumunun gözden geçirilmesi.",
+      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/1983712144sayilicumhurbaskanikarariresmigazetedeyayimlandi"
     }
   ]
 }
