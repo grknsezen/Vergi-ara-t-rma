@@ -1,5 +1,5 @@
 {
-  "tarih": "2026-12-30",
+  "tarih": "2026-12-31",
   "denetci_puani": 5,
   "onay": true,
   "ai_destekli": true,
@@ -11,62 +11,64 @@
   },
   "gelismeler": [
     {
-      "id": "2026-12-30-01",
-      "oncelik": "BILGI",
+      "id": "2026-12-31-01",
+      "oncelik": "KRITIK",
       "durum": "YURURLUKTE",
-      "baslik": "2027 Yılı Serbest Muhasebecilik, Serbest Muhasebeci Mali Müşavirlik ve Yeminli Mali Müşavirlik Asgari Ücret Tarifesi",
-      "mevzuat_ref": "33476 sayılı Resmi Gazete",
-      "yururluk_tarihi": "2027-01-01",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "YMM/SMMM Asgari Ücret",
-      "ymm_aksiyonu": "2027 yılı sözleşmelerinde yeni asgari ücret tarifesinin dikkate alınması.",
-      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261230-9.htm"
-    },
-    {
-      "id": "2026-12-30-02",
-      "oncelik": "IZLENECEK",
-      "durum": "TASLAK",
-      "baslik": "Vergi Usul Kanunu Genel Tebliğinde Değişiklik Yapılmasına Dair Tebliğ (Sıra No: 507) Taslağı",
-      "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
-      "yururluk_tarihi": "Belirsiz",
-      "sektorler": [
-        "Genel"
-      ],
-      "etkilenen_alan": "Vergi Usul Kanunu",
-      "ymm_aksiyonu": "Taslak metnin incelenmesi ve varsa görüş bildirilmesi.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19810baskanligimizcavergiusulkanunug"
-    },
-    {
-      "id": "2026-12-30-03",
-      "oncelik": "IZLENECEK",
-      "durum": "TASLAK",
-      "baslik": "YN ÖKC Muafiyeti ve Entegrasyon Zorunluluğuna İlişkin Vergi Usul Kanunu Genel Tebliğ Taslağı",
-      "mevzuat_ref": "VUK Genel Tebliğ Taslağı",
-      "yururluk_tarihi": "Belirsiz",
-      "sektorler": [
-        "E-Ticaret",
-        "Hizmet"
-      ],
-      "etkilenen_alan": "Ödeme Kaydedici Cihazlar (ÖKC)",
-      "ymm_aksiyonu": "Mükelleflerin ÖKC entegrasyon süreçlerinin taslak kapsamında değerlendirilmesi.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/19809vergiusulkanunugeneltebligtaslagihakkindaduyuru"
-    },
-    {
-      "id": "2026-12-30-04",
-      "oncelik": "BILGI",
-      "durum": "YURURLUKTE",
-      "baslik": "Hasılat Esaslı Vergilendirme Usulü Uygulanacak Sektör ve Vergi Oranı Hakkında Karar (Karar Sayısı: 12144)",
-      "mevzuat_ref": "33470 sayılı Resmi Gazete",
-      "yururluk_tarihi": "2026-12-24",
+      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (III) Sayılı Listenin (B) Cetvelinde Yer Alan Bazı Mallara Uygulanan Özel Tüketim Vergisi Oranları ve Maktu Vergi Tutarlarının Yeniden Belirlenmesi",
+      "mevzuat_ref": "4760 Sayılı ÖTV Kanunu",
+      "yururluk_tarihi": "2026-12-31",
       "sektorler": [
         "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "ÖTV",
+      "ymm_aksiyonu": "Mükelleflerin güncel ÖTV oranlarını ve maktu tutarlarını beyanname süreçlerinde dikkate alması sağlanmalıdır.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-3.pdf"
+    },
+    {
+      "id": "2026-12-31-02",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "4760 Sayılı Özel Tüketim Vergisi Kanununa Ekli (I) Sayılı Listede Yer Alan Mallar İçin Belirlenen Maktu Vergi Tutarları Hakkında Karar",
+      "mevzuat_ref": "4760 Sayılı ÖTV Kanunu",
+      "yururluk_tarihi": "2027-01-01",
+      "sektorler": [
+        "Üretim",
+        "Genel"
+      ],
+      "etkilenen_alan": "ÖTV",
+      "ymm_aksiyonu": "2027 yılı için belirlenen yeni maktu vergi tutarlarının maliyet ve satış fiyatı hesaplamalarına yansıtılması kontrol edilmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-4.pdf"
+    },
+    {
+      "id": "2026-12-31-03",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "193 Sayılı Gelir Vergisi Kanununun Geçici 67 nci Maddesinde Yer Alan Tevkifat Oranları Hakkında Karar",
+      "mevzuat_ref": "193 Sayılı GVK",
+      "yururluk_tarihi": "2026-12-31",
+      "sektorler": [
+        "Genel",
         "Hizmet"
       ],
-      "etkilenen_alan": "KDV",
-      "ymm_aksiyonu": "Hasılat esaslı vergilendirme kapsamındaki mükelleflerin durumunun gözden geçirilmesi.",
-      "kaynak_url": "https://gib.gov.tr/duyuru-arsivi/guncel/1983712144sayilicumhurbaskanikarariresmigazetedeyayimlandi"
+      "etkilenen_alan": "Gelir Vergisi",
+      "ymm_aksiyonu": "Tevkifat oranlarındaki değişikliklerin finansal işlemler ve beyanlar üzerindeki etkisi analiz edilmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-5.pdf"
+    },
+    {
+      "id": "2026-12-31-04",
+      "oncelik": "KRITIK",
+      "durum": "YURURLUKTE",
+      "baslik": "5520 Sayılı Kurumlar Vergisi Kanununun 5 inci Maddesinin Birinci Fıkrasının (e) Bendinde Yer Alan İstisna Oranının Değiştirilmesi Hakkında Karar",
+      "mevzuat_ref": "5520 Sayılı KVK",
+      "yururluk_tarihi": "2026-12-31",
+      "sektorler": [
+        "Genel",
+        "Üretim"
+      ],
+      "etkilenen_alan": "Kurumlar Vergisi",
+      "ymm_aksiyonu": "İstisna oran değişikliğinin kurumlar vergisi matrahı ve beyanname üzerindeki etkileri gözden geçirilmelidir.",
+      "kaynak_url": "https://www.resmigazete.gov.tr/eskiler/2026/12/20261231-6.pdf"
     }
   ]
 }
